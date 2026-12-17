@@ -1,0 +1,102 @@
+[
+  {
+    "rank": 1,
+    "title": "bKash",
+    "appId": "com.bKash.customerapp"
+  },
+  {
+    "rank": 2,
+    "title": "ChatGPT",
+    "appId": "com.openai.chatgpt"
+  },
+  {
+    "rank": 3,
+    "title": "WhatsApp",
+    "appId": "com.whatsapp"
+  },
+  {
+    "rank": 4,
+    "title": "Nagad",
+    "appId": "com.konasl.nagad"
+  },
+  {
+    "rank": 5,
+    "title": "TikTok Lite - Save Data & Fast",
+    "appId": "com.zhiliaoapp.musically.go"
+  },
+  {
+    "rank": 6,
+    "title": "imo-International Calls & Chat",
+    "appId": "com.imo.android.imoim"
+  },
+  {
+    "rank": 7,
+    "title": "CapCut: Video & Photo Editor",
+    "appId": "com.lemon.lvoverseas"
+  },
+  {
+    "rank": 8,
+    "title": "TikTok",
+    "appId": "com.zhiliaoapp.musically"
+  },
+  {
+    "rank": 9,
+    "title": "Facebook",
+    "appId": "com.facebook.katana"
+  },
+  {
+    "rank": 10,
+    "title": "Messenger",
+    "appId": "com.facebook.orca"
+  },
+  {
+    "rank": 11,
+    "title": "Ridmik Keyboard",
+    "appId": "ridmik.keyboard"
+  },
+  {
+    "rank": 12,
+    "title": "ShareKaro: File Share&Transfer",
+    "appId": "com.sharekaro.app"
+  },
+  {
+    "rank": 13,
+    "title": "MyGP - Offer, Recharge, Sports",
+    "appId": "com.portonics.mygp"
+  },
+  {
+    "rank": 14,
+    "title": "Facebook Lite",
+    "appId": "com.facebook.lite"
+  },
+  {
+    "rank": 15,
+    "title": "Instagram",
+    "appId": "com.instagram.android"
+  },
+  {
+    "rank": 16,
+    "title": "PLAYit-All in One Video Player",
+    "appId": "com.playit.videoplayer"
+  },
+  {
+    "rank": 17,
+    "title": "imo HD - Video Calls and Chats",
+    "appId": "com.imo.android.imoimhd"
+  },
+  {
+    "rank": 18,
+    "title": "Google Gemini",
+    "appId": "com.google.android.apps.bard"
+  },
+  {
+    "rank": 19,
+    "title": "Snapchat",
+    "appId": "com.snapchat.android"
+  },
+  {
+    "rank": 20,
+    "title": "Telegram",
+    "appId": "org.telegram.messenger"
+  }
+]

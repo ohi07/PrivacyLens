@@ -1,0 +1,33 @@
+\documentclass{article}
+\usepackage[paperwidth=594mm,paperheight=841mm,margin=0pt]{geometry}
+\input{style}
+\newcommand{\sz}[1]{\fontsize{#1}{\fpeval{#1*1.21}}\selectfont}
+\begin{document}
+\noindent\begin{tikzpicture}[remember picture,overlay]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm,every node/.style={anchor=north west,inner sep=0pt,text=ink,align=left}]
+\fill[ink](0,0)rectangle(594,193);
+\node[text=mint] at(32,25){\sz{28}\bfseries BRAC UNIVERSITY \quad / \quad CSE772 \quad SECURE PROGRAMMING};
+\node[text=white] at(30,51){\sz{118}\bfseries PrivacyLens};
+\node[text=white] at(33,111){\sz{51}\bfseries Do Android privacy labels agree\\\sz{51}\bfseries with the policies users read?};
+\begin{scope}[shift={(480,92)}]
+\draw[mint,line width=6pt](-19,0)circle(36);
+\draw[white,line width=6pt](19,0)circle(36);
+\draw[amber,line width=10pt,line cap=round](44,27)--(72,55);
+\draw[white,line width=6pt,line cap=round](-10,0)--(-3,8)--(11,-9);
+\end{scope}
+\node[text=ocean] at (33,213){\sz{29}\bfseries BANGLADESH TOP FREE \quad / \quad 17 DECEMBER 2026};
+\node at(32,237){\sz{49}\bfseries Policies supported 39 of 54 disclosures.};
+\node[text=grayblue,text width=527mm] at(33,267){\sz{31}Each square represents one data type listed under collection or sharing. We looked for the same practice in the developer's privacy policy.\par};
+\node at(32,307){\resizebox{524mm}{!}{\input{figures/comparison}}};
+\fill[ink] (0,502)rectangle(594,625);
+\node[text=amber] at(33,516){\sz{40}\bfseries Six of the eight gaps came from ShareKaro};
+\node[text=white,text width=525mm] at(33,545){\sz{31}Its label lists approximate and precise location. Its policy describes network type and device identifiers without explaining location collection. Across the sample, seven more entries were unclear. We found no explicit contradiction.\par};
+\node[text=ocean] at(33,641){\sz{29}\bfseries HOW WE CHECKED};
+\node[text width=246mm] at(33,664){\sz{27}We retrieved 20 labels and extracted 11 policy texts. We selected five apps and reviewed 53 collection entries and one sharing entry.\par};
+\node[text width=246mm] at(33,732){\sz{26}Google Play Scraper retrieved disclosures. Trafilatura extracted text and spaCy helped locate evidence for review.\par};
+\node[text=ocean] at(310,641){\sz{29}\bfseries BRAC UNIVERSITY \quad / \quad CSE772};
+\node[text width=248mm] at(310,664){\sz{25}\roster};
+\draw[ocean,line width=2pt](33,800)--(561,800);
+\node at(33,811){\sz{24}\bfseries github.com/ohi07/PrivacyLens \quad / \quad Document review only. App behavior was not tested.};
+\end{scope}\end{tikzpicture}\null
+\end{document}

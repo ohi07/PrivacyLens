@@ -1,0 +1,52 @@
+[
+  {
+    "rank": 1,
+    "title": "bKash",
+    "appId": "com.bKash.customerapp"
+  },
+  {
+    "rank": 2,
+    "title": "ChatGPT",
+    "appId": "com.openai.chatgpt"
+  },
+  {
+    "rank": 3,
+    "title": "WhatsApp",
+    "appId": "com.whatsapp"
+  },
+  {
+    "rank": 4,
+    "title": "Nagad",
+    "appId": "com.konasl.nagad"
+  },
+  {
+    "rank": 5,
+    "title": "TikTok Lite - Save Data & Fast",
+    "appId": "com.zhiliaoapp.musically.go"
+  },
+  {
+    "rank": 6,
+    "title": "imo-International Calls & Chat",
+    "appId": "com.imo.android.imoim"
+  },
+  {
+    "rank": 7,
+    "title": "CapCut: Video & Photo Editor",
+    "appId": "com.lemon.lvoverseas"
+  },
+  {
+    "rank": 8,
+    "title": "TikTok",
+    "appId": "com.zhiliaoapp.musically"
+  },
+  {
+    "rank": 9,
+    "title": "Facebook",
+    "appId": "com.facebook.katana"
+  },
+  {
+    "rank": 10,
+    "title": "Messenger",
+    "appId": "com.facebook.orca"
+  }
+]

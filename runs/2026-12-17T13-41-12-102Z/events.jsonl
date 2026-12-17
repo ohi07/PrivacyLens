@@ -1,0 +1,53 @@
+{"utc":"2026-12-17T13:41:12.103Z","event":"start","dir":"runs/2026-12-17T13-41-12-102Z","chart":"TOP_FREE","country":"bd","language":"en","node":"v24.24.0"}
+{"utc":"2026-12-17T13:41:16.206Z","event":"chart","count":20}
+{"utc":"2026-12-17T13:41:16.369Z","event":"label","appId":"com.bKash.customerapp","rank":1,"collected":0,"shared":1,"policy":true}
+{"utc":"2026-12-17T13:41:16.512Z","event":"label","appId":"com.openai.chatgpt","rank":2,"collected":11,"shared":1,"policy":true}
+{"utc":"2026-12-17T13:41:16.683Z","event":"label","appId":"com.whatsapp","rank":3,"collected":14,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:16.823Z","event":"label","appId":"com.konasl.nagad","rank":4,"collected":11,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:16.955Z","event":"label","appId":"com.zhiliaoapp.musically.go","rank":5,"collected":25,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:17.096Z","event":"label","appId":"com.imo.android.imoim","rank":6,"collected":6,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:17.241Z","event":"label","appId":"com.lemon.lvoverseas","rank":7,"collected":15,"shared":1,"policy":true}
+{"utc":"2026-12-17T13:41:17.379Z","event":"label","appId":"com.zhiliaoapp.musically","rank":8,"collected":25,"shared":6,"policy":true}
+{"utc":"2026-12-17T13:41:17.542Z","event":"label","appId":"com.facebook.katana","rank":9,"collected":37,"shared":5,"policy":true}
+{"utc":"2026-12-17T13:41:17.673Z","event":"label","appId":"com.facebook.orca","rank":10,"collected":37,"shared":5,"policy":true}
+{"utc":"2026-12-17T13:41:17.817Z","event":"label","appId":"ridmik.keyboard","rank":11,"collected":3,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:17.951Z","event":"label","appId":"com.sharekaro.app","rank":12,"collected":8,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:18.093Z","event":"label","appId":"com.portonics.mygp","rank":13,"collected":11,"shared":6,"policy":true}
+{"utc":"2026-12-17T13:41:18.199Z","event":"label","appId":"com.facebook.lite","rank":14,"collected":37,"shared":5,"policy":true}
+{"utc":"2026-12-17T13:41:18.334Z","event":"label","appId":"com.instagram.android","rank":15,"collected":37,"shared":5,"policy":true}
+{"utc":"2026-12-17T13:41:18.466Z","event":"label","appId":"com.playit.videoplayer","rank":16,"collected":14,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:18.594Z","event":"label","appId":"com.imo.android.imoimhd","rank":17,"collected":7,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:18.730Z","event":"label","appId":"com.google.android.apps.bard","rank":18,"collected":31,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:18.853Z","event":"label","appId":"com.snapchat.android","rank":19,"collected":26,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:18.989Z","event":"label","appId":"org.telegram.messenger","rank":20,"collected":10,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:41:18.989Z","event":"end"}
+{"appId": "com.bKash.customerapp", "event": "policy", "url": "https://www.bkash.com/en/page/privacy-notice", "error": "HTTP Error 403: Forbidden", "utc": "2026-12-17T13:41:21.865758+00:00"}
+{"appId": "com.openai.chatgpt", "event": "policy", "url": "https://openai.com/policies/privacy-policy", "error": "HTTP Error 403: Forbidden", "utc": "2026-12-17T13:41:24.483990+00:00"}
+{"appId": "com.whatsapp", "event": "policy", "url": "https://www.whatsapp.com/legal/privacy-policy", "resolved": "https://www.whatsapp.com/legal/privacy-policy", "chars": 25580, "sha256": "5e382b0f8b3c34cfc02c84e04ef447d3900f41bcace46bd97adbc47f00fd73c8", "utc": "2026-12-17T13:41:27.463224+00:00"}
+{"appId": "com.konasl.nagad", "event": "policy", "url": "https://nagad.com.bd/pg/?n=privacy-policy", "error": "HTTP Error 403: Forbidden", "utc": "2026-12-17T13:41:33.717298+00:00"}
+{"appId": "com.zhiliaoapp.musically.go", "event": "policy", "url": "https://www.tiktok.com/legal/privacy-policy", "resolved": "https://www.tiktok.com/legal/page/row/privacy-policy/en", "chars": 30104, "sha256": "aa88a10ce76eeb2869be6da1fae6c2d99108cd33a7d0c159ae1960fdb26eac49", "utc": "2026-12-17T13:41:45.294779+00:00"}
+{"appId": "com.imo.android.imoim", "event": "policy", "url": "https://imo.im/privacy", "resolved": "https://imo.im/privacy", "chars": 41375, "sha256": "83f21809ed01dafaca6800127bcdae3aa07941d41e53afe4f68d0b3d1ee368be", "utc": "2026-12-17T13:41:49.284456+00:00"}
+{"appId": "com.lemon.lvoverseas", "event": "policy", "url": "https://www.capcut.com/clause/privacy-policy", "resolved": "https://www.capcut.com/clause/privacy-policy", "chars": 57848, "sha256": "3d972b5a900012b0e83e443b67445dbdf19e5198493e7cf483f7de3704edd0cb", "utc": "2026-12-17T13:41:53.984456+00:00"}
+{"appId": "com.zhiliaoapp.musically", "event": "policy", "url": "https://www.tiktok.com/legal/privacy-policy", "resolved": "https://www.tiktok.com/legal/page/row/privacy-policy/en", "chars": 30104, "sha256": "aa88a10ce76eeb2869be6da1fae6c2d99108cd33a7d0c159ae1960fdb26eac49", "utc": "2026-12-17T13:42:01.566315+00:00"}
+{"appId": "com.facebook.katana", "event": "policy", "url": "https://www.facebook.com/about/privacy/", "resolved": "https://www.facebook.com/privacy/policy/", "error": "Missing or short extraction", "utc": "2026-12-17T13:42:07.323241+00:00"}
+{"appId": "com.facebook.orca", "event": "policy", "url": "https://m.facebook.com/policy.php", "resolved": "https://m.facebook.com/privacy/policy/", "chars": 63796, "sha256": "a71142bc393344173a38a208224006989f898be0b3fbd0d3ca3a666b52a4ac04", "utc": "2026-12-17T13:42:12.782532+00:00"}
+{"appId": "ridmik.keyboard", "event": "policy", "url": "https://ridmik.com/about/ridmik/privacy", "error": "HTTP Error 403: Forbidden", "utc": "2026-12-17T13:42:16.148389+00:00"}
+{"appId": "com.sharekaro.app", "event": "policy", "url": "https://web.sharekaro.app/t/privacy.html", "resolved": "https://web.sharekaro.app/t/privacy.html", "chars": 5416, "sha256": "e8d6d71f24853a8bafa1feb17ea66fdffeda20111a9f56202fdc18c77ed4aa72", "utc": "2026-12-17T13:42:18.921316+00:00"}
+{"appId": "com.portonics.mygp", "event": "policy", "url": "https://www.grameenphone.com/privacy-policy", "resolved": "https://www.grameenphone.com/privacy-policy", "chars": 13875, "sha256": "0a6ae010ecb37766ab473755b4424e3ad78a9e5beefe7641f9f00b20a2eba183", "utc": "2026-12-17T13:42:24.781945+00:00"}
+{"appId": "com.facebook.lite", "event": "policy", "url": "https://www.facebook.com/about/privacy/", "resolved": "https://www.facebook.com/privacy/policy/", "error": "Missing or short extraction", "utc": "2026-12-17T13:42:35.591751+00:00"}
+{"appId": "com.instagram.android", "event": "policy", "url": "http://instagram.com/legal/privacy/", "error": "Expected HTTPS", "utc": "2026-12-17T13:42:35.592107+00:00"}
+{"appId": "com.playit.videoplayer", "event": "policy", "url": "http://www.playit2019.com/privacy.html", "error": "Expected HTTPS", "utc": "2026-12-17T13:42:35.592497+00:00"}
+{"appId": "com.imo.android.imoimhd", "event": "policy", "url": "https://imo.im/privacy", "resolved": "https://imo.im/privacy", "chars": 41375, "sha256": "83f21809ed01dafaca6800127bcdae3aa07941d41e53afe4f68d0b3d1ee368be", "utc": "2026-12-17T13:42:43.407990+00:00"}
+{"appId": "com.google.android.apps.bard", "event": "policy", "url": "https://support.google.com/bard/answer/13594961", "resolved": "https://support.google.com/gemini/answer/13594961", "chars": 58771, "sha256": "ffae4acecc2970ee6c4e0cb8a3a6de44ff867130f43c1bc6f532b003bc4f1e81", "utc": "2026-12-17T13:42:51.009628+00:00"}
+{"appId": "com.snapchat.android", "event": "policy", "url": "http://www.snapchat.com/privacy", "error": "Expected HTTPS", "utc": "2026-12-17T13:42:51.009856+00:00"}
+{"appId": "org.telegram.messenger", "event": "policy", "url": "https://telegram.org/privacy", "resolved": "https://telegram.org/privacy", "chars": 26810, "sha256": "cbefb8c3e910662e3c5087c0592121e71e45345c20d12a10e0abbfc991f0d0b2", "utc": "2026-12-17T13:42:54.890509+00:00"}
+{"utc": "2026-12-17T13:48:26.099311+00:00", "appId": "com.whatsapp", "event": "metadata", "fields": 8}
+{"utc": "2026-12-17T13:48:31.952807+00:00", "appId": "com.whatsapp", "event": "permissions", "fields": 15}
+{"utc": "2026-12-17T13:48:34.041048+00:00", "appId": "com.imo.android.imoim", "event": "metadata", "fields": 8}
+{"utc": "2026-12-17T13:48:37.416815+00:00", "appId": "com.imo.android.imoim", "event": "permissions", "fields": 12}
+{"utc": "2026-12-17T13:48:39.730057+00:00", "appId": "com.lemon.lvoverseas", "event": "metadata", "fields": 8}
+{"utc": "2026-12-17T13:48:42.740915+00:00", "appId": "com.lemon.lvoverseas", "event": "permissions", "fields": 8}
+{"utc": "2026-12-17T13:48:44.541117+00:00", "appId": "com.sharekaro.app", "event": "metadata", "fields": 8}
+{"utc": "2026-12-17T13:48:46.460533+00:00", "appId": "com.sharekaro.app", "event": "permissions", "fields": 9}
+{"utc": "2026-12-17T13:48:48.101237+00:00", "appId": "org.telegram.messenger", "event": "metadata", "fields": 8}
+{"utc": "2026-12-17T13:48:50.301954+00:00", "appId": "org.telegram.messenger", "event": "permissions", "fields": 12}

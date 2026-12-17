@@ -1,0 +1,10 @@
+app,action,subtype,sentences,reason_for_review
+WhatsApp,collect,Precise location,69,Check off-device transfer and optional feature scope
+WhatsApp,share,Service provider transfers,137-139,Processing on behalf of the developer may be exempt
+imo,collect,Precise location,74-76,Check GPS use and off-device processing
+imo,collect,Approximate location,76,Check IP-derived location and service scope
+imo,share,Device or other IDs,188-190,Advertising recipients require transfer and exception review
+CapCut,collect,Purchase history,16 and 49,Identify payment processor and affected platform
+CapCut,collect,User payment info,16,Separate developer and payment provider processing
+Telegram,collect,Phone number,12 and 51,Registration numbers may be covered by User IDs
+Telegram,share,Voice or sound recordings,171-173,Check optional transcription and processor status

@@ -1,0 +1,13 @@
+test_snapshot (test_pilot.Pilot.test_snapshot) ... ok
+test_actions (test_review.Review.test_actions) ... ok
+test_context (test_review.Review.test_context) ... ok
+test_denominator (test_review.Review.test_denominator) ... ok
+test_missing (test_review.Review.test_missing) ... ok
+test_schema (test_review.Review.test_schema) ... ok
+test_counts (test_study.Study.test_counts) ... ok
+test_grouping (test_study.Study.test_grouping) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.007s
+
+OK

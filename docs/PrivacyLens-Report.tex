@@ -1,0 +1,99 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=22mm]{geometry}
+\input{style}
+\setlength{\parskip}{6pt}
+\renewcommand{\arraystretch}{1.42}
+\newcommand{\head}[2]{{\small\bfseries\color{ocean}PRIVACYLENS \quad / \quad CSE772 \hfill BRAC UNIVERSITY \quad / \quad #1}\par
+{\color{ocean}\hrule}\vspace{8mm}{\huge\bfseries #2\par}\vspace{3mm}}
+\newcommand{\sub}[1]{\par\vspace{3mm}{\large\bfseries\color{ocean}#1\par}}
+\newcommand{\footline}{\vfill{\color{ocean}\hrule}\smallskip{\small Secure Programming \quad / \quad 17 December 2026 \hfill PrivacyLens \quad / \quad \thepage}}
+\newcommand{\evidence}{\head{APPENDIX}{Evidence by disclosure}\small C = supported \quad L = not located \quad U = unclear \quad S = policy sentence number\par All rows concern collection unless marked Share. For L, the references point to the closest passages reviewed.\par}
+\newcommand{\entry}[4]{\par\noindent\begin{minipage}[t]{.35\linewidth}\bfseries #1\end{minipage}\begin{minipage}[t]{.64\linewidth}\textcolor{ocean}{\bfseries #2 \quad S#3}\quad #4\end{minipage}\par}
+\begin{document}\color{ink}\raggedright
+\head{01}{Android Privacy Discrepancy Analysis}
+{\Large Google Play Data Safety labels and privacy policies\par}
+\sub{Research question}
+When an app lists a data type under collection or sharing, can a reader find the same practice in the linked privacy policy?
+\sub{Findings}
+We reviewed 54 disclosures from five apps on the Bangladesh Top Free chart. Policies supported 39 entries (72.2\%). For eight entries (14.8\%), we could not locate the specific practice. Seven (13.0\%) remained unclear. We found no explicit denial of a listed practice under comparable conditions.
+
+\begin{center}\input{figures/comparison}\end{center}
+{\small\color{grayblue}Figure 1. Each square represents one app, action and data type. The fraction at right shows supported entries over all entries for that app. Colors group decisions within each row.\par}
+\sub{Why the gaps matter}
+ShareKaro accounts for six of the eight missing descriptions. Its policy explains device identifiers and file metadata, yet a reader looking for the location disclosures would find little detail. The evidence concerns what readers can verify in two documents. We did not observe network traffic or test app behavior.
+\sub{BRAC University \quad / \quad CSE772}
+\roster
+\footline\newpage
+\head{02}{From the chart to a review decision}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm]
+\foreach \x/\n/\t in {0/20/Play labels,42/11/Policy texts,84/5/Selected apps,126/54/Disclosures}{
+\fill[ice](\x,0)rectangle ++(34,19);
+\node[text=ocean] at(\x+17,12){\Large\bfseries\n};
+\node at(\x+17,5){\small\t};}
+\foreach \x in {35,77,119}\draw[->,thick,ocean](\x,9)--++(6,0);
+\end{tikzpicture}
+\end{center}
+{\small\color{grayblue}Figure 2. The first three stages count apps. The last counts the entries we reviewed.\par}
+\sub{Sampling and scope}
+On 17 December 2026 we requested the first 20 entries in the Bangladesh Top Free chart in English. Eleven linked pages produced at least 500 characters. A text passing that threshold can still be incomplete. We kept the three pilot apps and added ShareKaro for file transfer and Telegram for cloud messaging. This purposive sample cannot estimate prevalence across the store. The chart specifies Bangladesh. The scraper's Data Safety call uses the language parameter without guaranteeing a Bangladesh-specific label.
+\sub{Collection and text processing}
+The Node.js google-play-scraper library supplied ranks, policy links, security practices and collected and shared data. Its Python counterpart supplied metadata and permissions. Trafilatura extracted each linked page. We recorded timestamps, failures and SHA-256 hashes. A spaCy English sentencizer numbered the text from one. Rules paired data terms with collection or sharing verbs and flagged conditional or negative language. We examined surrounding passages as well as rule hits. Each review key combines package, action and subtype across 14 possible Play categories.
+\sub{Coding guide}
+\textbf{C \enspace Supported.} The policy describes the same action and data type, including feature-dependent cases. We allow direct equivalents such as a mobile number used as a unique identifier.
+
+\textbf{L \enspace Not located.} We could not locate a description specific enough to support the label. \textbf{U \enspace Unclear.} A plausible passage leaves the category, scope or precision ambiguous. \textbf{D \enspace Direct conflict.} The policy explicitly denies the same action for the same data and circumstances.
+
+The main rate divides C by all listed entries, including U. We recorded purposes and optionality separately. Nine selected policy-to-label checks in the repository explore omissions in the opposite direction and stay outside this denominator.
+\footline\newpage
+\head{03}{Where the documents diverge}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule App & Rank & Collect & Share & C & L & U & Support\\\midrule
+WhatsApp &3&14&0&12&1&1&85.7\%\\
+imo &6&6&0&6&0&0&100\%\\
+CapCut &7&15&1&11&1&4&68.8\%\\
+ShareKaro &12&8&0&1&6&1&12.5\%\\
+Telegram &20&10&0&9&0&1&90.0\%\\\midrule
+\textbf{Total}&&53&1&39&8&7&72.2\%\\\bottomrule
+\end{tabular*}
+\sub{Collection dominates the result}
+Of 53 collection entries, 39 had support (73.6\%). CapCut supplied the only sharing entry, installed apps for app functionality. Its policy discusses file information and integrations, but we could not establish that it shares an inventory of installed apps. A single entry gives little evidence about sharing across the five services.
+\sub{A permission can guide the next question}
+ShareKaro lists both approximate and precise location. Its permissions include Location. Sentence 12 describes the network type, device model and identifiers. None specifies how the app obtains location. The policy dates from September 2021, so changes between releases could explain some of the gap. A developer could clarify which feature uses location and whether coordinates leave the device.
+\sub{The direction of comparison matters}
+WhatsApp (S69) and imo (S74--76) discuss precise location, although neither retrieved collection list names it. A reviewer should check whether processing stays on the device and whether disclosure exceptions apply. Telegram (S171--173) describes optional transcription involving Google. Determining the recipient's role matters before treating a transfer as sharing under Play's rules.
+\sub{How uncertainty affects the estimate}
+Excluding the seven unclear entries raises support to 39/47 (83.0\%). Excluding ShareKaro instead gives 38/46 (82.6\%). Both changes illustrate how much the headline depends on coding choices and sample composition. Neither calculation resolves the missing evidence.
+\footline\newpage
+\head{04}{Interpretation and reproducibility}
+\sub{Optional features and purposes}
+The imo label marks name collection as nonoptional for app functionality. Its policy makes names optional at registration and mentions names in support (S32, S104). A name can therefore have clear category support while its necessity remains open. A follow-up check should separate registration requirements from optional profile fields and support requests.
+
+WhatsApp requires a phone number at registration (S29). This supports the collection entry. Verifying every listed purpose, including analytics and fraud prevention, would require additional purpose-specific evidence.
+\sub{Security statements}
+Four labels describe encryption in transit and deletion requests. ShareKaro's retrieved label reports no encryption and no deletion option. Broad assurances about protection do not establish transport encryption or an accessible deletion process. These statements remain outside the 54 data entries.
+\sub{Limits and next checks}
+The policy texts may cover multiple products, platforms or regions. Blocked pages and extraction failures restrict the sample. Only one coding pass is available. A second reviewer should independently code the rows, compare disagreements and retain both judgments before reconciliation. The findings describe documentation coverage and cannot establish compliance or actual data flows.
+\sub{Reproducing the results}
+The repository preserves both collection runs. The analysis uses the run starting at 13:41 UTC. Run \texttt{python analyze.py} to join the reviewed CSV to the frozen labels, check the keys and regenerate the summary, app JSON files and appendix. The appendix paraphrases policy evidence. Full third-party texts stay local. For a new extraction, compare the text hash before reusing sentence numbers.
+\sub{Sources and materials}
+\href{https://github.com/ohi07/PrivacyLens}{PrivacyLens repository} \quad
+\href{https://support.google.com/googleplay/android-developer/answer/10787469}{Google Play Data Safety guidance}
+
+Policies retrieved on 17 December 2026\par
+\href{https://www.whatsapp.com/legal/privacy-policy}{WhatsApp}\quad
+\href{https://imo.im/privacy}{imo}\quad
+\href{https://www.capcut.com/clause/privacy-policy}{CapCut}\quad
+\href{https://web.sharekaro.app/t/privacy.html}{ShareKaro}\quad
+\href{https://telegram.org/privacy}{Telegram}
+
+\href{https://github.com/facundoolano/google-play-scraper}{Node.js scraper}\quad
+\href{https://github.com/JoMingyu/google-play-scraper}{Python scraper}\quad
+\href{https://trafilatura.readthedocs.io/}{Trafilatura}\quad
+\href{https://spacy.io/}{spaCy}
+\footline\newpage
+\setlength{\parskip}{4pt}
+\evidence
+\input{ledger}
+\footline
+\end{document}

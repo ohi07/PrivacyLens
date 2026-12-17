@@ -1,0 +1,329 @@
+{
+  "rank": 7,
+  "title": "CapCut: Video & Photo Editor",
+  "appId": "com.lemon.lvoverseas",
+  "metadata": {
+    "title": "CapCut: Video & Photo Editor",
+    "genre": "Video Players & Editors",
+    "installs": "1,000,000,000+",
+    "developer": "Bytedance Pte. Ltd.",
+    "containsAds": false,
+    "adSupported": false,
+    "privacyPolicy": "https://www.capcut.com/clause/privacy-policy",
+    "version": "20.6.0"
+  },
+  "permissions": {
+    "Calendar": [
+      "add or modify calendar events and send email to guests without owners' knowledge",
+      "read calendar events plus confidential information"
+    ],
+    "Photos/Media/Files": [
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Storage": [
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Camera": [
+      "take pictures and videos"
+    ],
+    "Microphone": [
+      "record audio"
+    ],
+    "Wi-Fi connection information": [
+      "view Wi-Fi connections"
+    ],
+    "Other": [
+      "change network connectivity",
+      "close other apps",
+      "control vibration",
+      "draw over other apps",
+      "full network access",
+      "install shortcuts",
+      "prevent device from sleeping",
+      "toggle sync on and off",
+      "uninstall shortcuts",
+      "use accounts on the device",
+      "view network connections"
+    ],
+    "Uncategorized": [
+      "receive data from Internet"
+    ]
+  },
+  "policy": "https://www.capcut.com/clause/privacy-policy",
+  "sha256": "3d972b5a900012b0e83e443b67445dbdf19e5198493e7cf483f7de3704edd0cb",
+  "security": [
+    {
+      "practice": "Data is encrypted in transit",
+      "description": "Your data is transferred over a secure connection"
+    },
+    {
+      "practice": "You can request that data be deleted",
+      "description": "The developer provides a way for you to request that your data be deleted"
+    }
+  ],
+  "categories": {
+    "Location": [
+      {
+        "data": "Approximate location",
+        "optional": false,
+        "purpose": "App functionality",
+        "type": "Location",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Approximate location",
+          "code": "C",
+          "sentences": "27",
+          "basis": "SIM region and IP supply approximate location."
+        }
+      }
+    ],
+    "Personal info": [
+      {
+        "data": "Email address",
+        "optional": false,
+        "purpose": "Account management",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Email address",
+          "code": "C",
+          "sentences": "43",
+          "basis": "Third-party sign-in can supply an email."
+        }
+      },
+      {
+        "data": "User IDs",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "User IDs",
+          "code": "U",
+          "sentences": "8-9,25",
+          "basis": "Login credentials alone do not establish a unique user ID."
+        }
+      },
+      {
+        "data": "Phone number",
+        "optional": true,
+        "purpose": "App functionality, Account management",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Phone number",
+          "code": "C",
+          "sentences": "8-9",
+          "basis": "A phone number can be part of an account profile."
+        }
+      }
+    ],
+    "Financial info": [],
+    "Health and fitness": [],
+    "Messages": [],
+    "Photos and videos": [
+      {
+        "data": "Photos",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Photos and videos",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Photos",
+          "code": "C",
+          "sentences": "11-13",
+          "basis": "Users upload photographs."
+        }
+      },
+      {
+        "data": "Videos",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Photos and videos",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Videos",
+          "code": "C",
+          "sentences": "11-13",
+          "basis": "Users upload video content."
+        }
+      }
+    ],
+    "Audio": [
+      {
+        "data": "Voice or sound recordings",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Audio",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Voice or sound recordings",
+          "code": "C",
+          "sentences": "11-13",
+          "basis": "Uploaded media includes audio recordings."
+        }
+      },
+      {
+        "data": "Music files",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Audio",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Music files",
+          "code": "U",
+          "sentences": "11-13",
+          "basis": "General audio does not establish a separate music category."
+        }
+      },
+      {
+        "data": "Other audio files",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Audio",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Other audio files",
+          "code": "U",
+          "sentences": "11-13",
+          "basis": "Other audio cannot be distinguished from recordings."
+        }
+      }
+    ],
+    "Files and docs": [],
+    "Calendar": [],
+    "Contacts": [],
+    "App activity": [
+      {
+        "data": "App interactions",
+        "optional": false,
+        "purpose": "Analytics, Personalization",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "App interactions",
+          "code": "C",
+          "sentences": "29-30",
+          "basis": "Usage includes views and interactions."
+        }
+      },
+      {
+        "data": "Other user-generated content",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Other user-generated content",
+          "code": "C",
+          "sentences": "11-13",
+          "basis": "Prompts and templates are user submissions."
+        }
+      },
+      {
+        "data": "Other actions",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Other actions",
+          "code": "U",
+          "sentences": "29-30",
+          "basis": "Filter activity may overlap with interactions. Scope is unclear."
+        }
+      },
+      {
+        "data": "Installed apps",
+        "optional": false,
+        "purpose": "App functionality",
+        "type": "App activity",
+        "action": "share",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "share",
+          "subtype": "Installed apps",
+          "code": "L",
+          "sentences": "23,57-59",
+          "basis": "File names and partner integrations do not expressly establish sharing a list of installed apps."
+        }
+      }
+    ],
+    "Web browsing": [],
+    "App info and performance": [
+      {
+        "data": "Crash logs",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Crash logs",
+          "code": "C",
+          "sentences": "24",
+          "basis": "Crash reports appear in technical information."
+        }
+      },
+      {
+        "data": "Diagnostics",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Diagnostics",
+          "code": "C",
+          "sentences": "24",
+          "basis": "The technical section covers diagnostics."
+        }
+      }
+    ],
+    "Device or other IDs": [
+      {
+        "data": "Device or other IDs",
+        "optional": false,
+        "purpose": "App functionality, Analytics, Fraud prevention, security, and compliance, Personalization, Account management",
+        "type": "Device or other IDs",
+        "action": "collect",
+        "review": {
+          "appId": "com.lemon.lvoverseas",
+          "action": "collect",
+          "subtype": "Device or other IDs",
+          "code": "C",
+          "sentences": "22-23",
+          "basis": "Device and advertising identifiers are technical information."
+        }
+      }
+    ]
+  }
+}

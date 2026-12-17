@@ -1,0 +1,55 @@
+appId,action,subtype,code,sentences,basis
+com.whatsapp,collect,Contacts,C,45,Optional upload sends address-book entries.
+com.whatsapp,collect,App interactions,C,62-64,Activity logs include frequency and duration of interactions.
+com.whatsapp,collect,In-app search history,L,62-64,Usage logs are described but no specific search history was located.
+com.whatsapp,collect,Other user-generated content,C,48-52,Group descriptions and status updates are user contributions.
+com.whatsapp,collect,User payment info,C,55-57,Payment methods are processed for payment features.
+com.whatsapp,collect,Purchase history,C,55-56,Transaction amounts and purchase details are processed.
+com.whatsapp,collect,Email address,C,59,A support request can supply a contact email.
+com.whatsapp,collect,User IDs,U,"29,67",Account and device identifiers overlap. A separate user ID is unclear.
+com.whatsapp,collect,Phone number,C,29,A phone number is required at registration.
+com.whatsapp,collect,Approximate location,C,71,IP and area codes estimate city or country.
+com.whatsapp,collect,Crash logs,C,63,The service logs crashes.
+com.whatsapp,collect,Diagnostics,C,62-63,The policy describes diagnostic information.
+com.whatsapp,collect,Other app performance data,C,62-63,Performance reports are named separately from crashes.
+com.whatsapp,collect,Device or other IDs,C,66-67,Identifiers link devices and accounts.
+com.imo.android.imoim,collect,App interactions,C,96-98,Usage records include viewed features and duration.
+com.imo.android.imoim,collect,Contacts,C,44-45,Address-book access depends on consent.
+com.imo.android.imoim,collect,Device or other IDs,C,100,Automatically collected device data includes advertising identifiers.
+com.imo.android.imoim,collect,Name,C,"32,104",Names may be provided during registration or support.
+com.imo.android.imoim,collect,Email address,C,"101,104",Email appears in Android registration and support.
+com.imo.android.imoim,collect,Phone number,C,31,Registration uses the mobile number as an account identifier.
+com.lemon.lvoverseas,collect,Device or other IDs,C,22-23,Device and advertising identifiers are technical information.
+com.lemon.lvoverseas,collect,Approximate location,C,27,SIM region and IP supply approximate location.
+com.lemon.lvoverseas,collect,Voice or sound recordings,C,11-13,Uploaded media includes audio recordings.
+com.lemon.lvoverseas,collect,Music files,U,11-13,General audio does not establish a separate music category.
+com.lemon.lvoverseas,collect,Other audio files,U,11-13,Other audio cannot be distinguished from recordings.
+com.lemon.lvoverseas,collect,Crash logs,C,24,Crash reports appear in technical information.
+com.lemon.lvoverseas,collect,Diagnostics,C,24,The technical section covers diagnostics.
+com.lemon.lvoverseas,collect,App interactions,C,29-30,Usage includes views and interactions.
+com.lemon.lvoverseas,collect,Other user-generated content,C,11-13,Prompts and templates are user submissions.
+com.lemon.lvoverseas,collect,Other actions,U,29-30,Filter activity may overlap with interactions. Scope is unclear.
+com.lemon.lvoverseas,collect,Photos,C,11-13,Users upload photographs.
+com.lemon.lvoverseas,collect,Videos,C,11-13,Users upload video content.
+com.lemon.lvoverseas,collect,Email address,C,43,Third-party sign-in can supply an email.
+com.lemon.lvoverseas,collect,User IDs,U,"8-9,25",Login credentials alone do not establish a unique user ID.
+com.lemon.lvoverseas,collect,Phone number,C,8-9,A phone number can be part of an account profile.
+com.lemon.lvoverseas,share,Installed apps,L,"23,57-59",File names and partner integrations do not expressly establish sharing a list of installed apps.
+com.sharekaro.app,collect,Crash logs,L,6-12,The usage section does not identify crash logs.
+com.sharekaro.app,collect,Diagnostics,L,6-14,Troubleshooting is a purpose. No diagnostic data type was located.
+com.sharekaro.app,collect,Other app performance data,L,6-12,No specific performance measurements were located.
+com.sharekaro.app,collect,Approximate location,L,12,Network type does not establish a location estimate.
+com.sharekaro.app,collect,Precise location,L,12,Device details do not specify fine location.
+com.sharekaro.app,collect,Device or other IDs,C,12,The device paragraph lists device identifiers.
+com.sharekaro.app,collect,App interactions,U,6-10,File metadata may describe a transfer but the scope of interaction logs is unclear.
+com.sharekaro.app,collect,Installed apps,L,6-12,No inventory of installed software was located.
+org.telegram.messenger,collect,Name,C,12-13,The account includes a profile name.
+org.telegram.messenger,collect,User IDs,C,51,The service uses a mobile number as a unique identifier.
+org.telegram.messenger,collect,Contacts,C,52-54,Users can enable contact synchronization.
+org.telegram.messenger,collect,Voice or sound recordings,C,171-173,Voice messages can be processed for transcription.
+org.telegram.messenger,collect,Other in-app messages,C,30,Cloud chat stores messages.
+org.telegram.messenger,collect,Photos,C,30,Cloud chat stores photos.
+org.telegram.messenger,collect,Videos,C,30,Cloud chat stores videos.
+org.telegram.messenger,collect,Approximate location,C,107,IP information can identify an approximate area.
+org.telegram.messenger,collect,Precise location,U,61-62,Live location is described without specifying accuracy.
+org.telegram.messenger,collect,Files and docs,C,30,Cloud chat stores documents.

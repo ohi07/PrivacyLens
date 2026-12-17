@@ -1,0 +1,260 @@
+{
+  "rank": 20,
+  "title": "Telegram",
+  "appId": "org.telegram.messenger",
+  "metadata": {
+    "title": "Telegram",
+    "genre": "Communication",
+    "installs": "1,000,000,000+",
+    "developer": "Telegram FZ-LLC",
+    "containsAds": false,
+    "adSupported": false,
+    "privacyPolicy": "https://telegram.org/privacy",
+    "version": "Varies with device"
+  },
+  "permissions": {
+    "Identity": [
+      "add or remove accounts",
+      "find accounts on the device",
+      "read your own contact card"
+    ],
+    "Contacts": [
+      "find accounts on the device",
+      "modify your contacts",
+      "read your contacts"
+    ],
+    "Location": [
+      "approximate location (network-based)",
+      "precise location (GPS and network-based)"
+    ],
+    "Phone": [
+      "directly call phone numbers",
+      "read call log",
+      "read phone status and identity"
+    ],
+    "Photos/Media/Files": [
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Storage": [
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Camera": [
+      "take pictures and videos"
+    ],
+    "Microphone": [
+      "record audio"
+    ],
+    "Wi-Fi connection information": [
+      "view Wi-Fi connections"
+    ],
+    "Device ID & call information": [
+      "read phone status and identity"
+    ],
+    "Other": [
+      "change your audio settings",
+      "control vibration",
+      "create accounts and set passwords",
+      "draw over other apps",
+      "full network access",
+      "install shortcuts",
+      "pair with Bluetooth devices",
+      "prevent device from sleeping",
+      "read Google service configuration",
+      "read sync settings",
+      "run at startup",
+      "toggle sync on and off",
+      "uninstall shortcuts",
+      "view network connections"
+    ],
+    "Uncategorized": [
+      "receive data from Internet"
+    ]
+  },
+  "policy": "https://telegram.org/privacy",
+  "sha256": "cbefb8c3e910662e3c5087c0592121e71e45345c20d12a10e0abbfc991f0d0b2",
+  "security": [
+    {
+      "practice": "Data is encrypted in transit",
+      "description": "Your data is transferred over a secure connection"
+    },
+    {
+      "practice": "You can request that data be deleted",
+      "description": "The developer provides a way for you to request that your data be deleted"
+    }
+  ],
+  "categories": {
+    "Location": [
+      {
+        "data": "Approximate location",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Location",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Approximate location",
+          "code": "C",
+          "sentences": "107",
+          "basis": "IP information can identify an approximate area."
+        }
+      },
+      {
+        "data": "Precise location",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Location",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Precise location",
+          "code": "U",
+          "sentences": "61-62",
+          "basis": "Live location is described without specifying accuracy."
+        }
+      }
+    ],
+    "Personal info": [
+      {
+        "data": "Name",
+        "optional": false,
+        "purpose": "App functionality",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Name",
+          "code": "C",
+          "sentences": "12-13",
+          "basis": "The account includes a profile name."
+        }
+      },
+      {
+        "data": "User IDs",
+        "optional": false,
+        "purpose": "App functionality",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "User IDs",
+          "code": "C",
+          "sentences": "51",
+          "basis": "The service uses a mobile number as a unique identifier."
+        }
+      }
+    ],
+    "Financial info": [],
+    "Health and fitness": [],
+    "Messages": [
+      {
+        "data": "Other in-app messages",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Messages",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Other in-app messages",
+          "code": "C",
+          "sentences": "30",
+          "basis": "Cloud chat stores messages."
+        }
+      }
+    ],
+    "Photos and videos": [
+      {
+        "data": "Photos",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Photos and videos",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Photos",
+          "code": "C",
+          "sentences": "30",
+          "basis": "Cloud chat stores photos."
+        }
+      },
+      {
+        "data": "Videos",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Photos and videos",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Videos",
+          "code": "C",
+          "sentences": "30",
+          "basis": "Cloud chat stores videos."
+        }
+      }
+    ],
+    "Audio": [
+      {
+        "data": "Voice or sound recordings",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Audio",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Voice or sound recordings",
+          "code": "C",
+          "sentences": "171-173",
+          "basis": "Voice messages can be processed for transcription."
+        }
+      }
+    ],
+    "Files and docs": [
+      {
+        "data": "Files and docs",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Files and docs",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Files and docs",
+          "code": "C",
+          "sentences": "30",
+          "basis": "Cloud chat stores documents."
+        }
+      }
+    ],
+    "Calendar": [],
+    "Contacts": [
+      {
+        "data": "Contacts",
+        "optional": true,
+        "purpose": "App functionality",
+        "type": "Contacts",
+        "action": "collect",
+        "review": {
+          "appId": "org.telegram.messenger",
+          "action": "collect",
+          "subtype": "Contacts",
+          "code": "C",
+          "sentences": "52-54",
+          "basis": "Users can enable contact synchronization."
+        }
+      }
+    ],
+    "App activity": [],
+    "Web browsing": [],
+    "App info and performance": [],
+    "Device or other IDs": []
+  }
+}

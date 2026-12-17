@@ -1,0 +1,338 @@
+{
+  "rank": 3,
+  "title": "WhatsApp",
+  "appId": "com.whatsapp",
+  "metadata": {
+    "title": "WhatsApp",
+    "genre": "Communication",
+    "installs": "10,000,000,000+",
+    "developer": "WhatsApp LLC",
+    "containsAds": false,
+    "adSupported": false,
+    "privacyPolicy": "https://www.whatsapp.com/legal/privacy-policy",
+    "version": "Varies with device"
+  },
+  "permissions": {
+    "Device & app history": [
+      "retrieve running apps"
+    ],
+    "Identity": [
+      "add or remove accounts",
+      "find accounts on the device",
+      "read your own contact card"
+    ],
+    "Calendar": [
+      "add or modify calendar events and send email to guests without owners' knowledge",
+      "read calendar events plus confidential information"
+    ],
+    "Contacts": [
+      "find accounts on the device",
+      "modify your contacts",
+      "read your contacts"
+    ],
+    "Location": [
+      "approximate location (network-based)",
+      "precise location (GPS and network-based)"
+    ],
+    "SMS": [
+      "receive text messages (SMS)",
+      "send SMS messages"
+    ],
+    "Phone": [
+      "directly call phone numbers",
+      "read call log",
+      "read phone status and identity"
+    ],
+    "Photos/Media/Files": [
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Storage": [
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Camera": [
+      "take pictures and videos"
+    ],
+    "Microphone": [
+      "record audio"
+    ],
+    "Wi-Fi connection information": [
+      "view Wi-Fi connections"
+    ],
+    "Device ID & call information": [
+      "read phone status and identity"
+    ],
+    "Other": [
+      "change network connectivity",
+      "change your audio settings",
+      "connect and disconnect from Wi-Fi",
+      "control Near Field Communication",
+      "control vibration",
+      "create accounts and set passwords",
+      "draw over other apps",
+      "full network access",
+      "install shortcuts",
+      "pair with Bluetooth devices",
+      "prevent device from sleeping",
+      "read Google service configuration",
+      "read sync settings",
+      "run at startup",
+      "send sticky broadcast",
+      "set an alarm",
+      "toggle sync on and off",
+      "uninstall shortcuts",
+      "use accounts on the device",
+      "view network connections"
+    ],
+    "Uncategorized": [
+      "read sync statistics",
+      "receive data from Internet"
+    ]
+  },
+  "policy": "https://www.whatsapp.com/legal/privacy-policy",
+  "sha256": "5e382b0f8b3c34cfc02c84e04ef447d3900f41bcace46bd97adbc47f00fd73c8",
+  "security": [
+    {
+      "practice": "Data is encrypted in transit",
+      "description": "Your data is transferred over a secure connection"
+    },
+    {
+      "practice": "You can request that data be deleted",
+      "description": "The developer provides a way for you to request that your data be deleted"
+    }
+  ],
+  "categories": {
+    "Location": [
+      {
+        "data": "Approximate location",
+        "optional": false,
+        "purpose": "App functionality, Analytics, Advertising or marketing, Fraud prevention, security, and compliance",
+        "type": "Location",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Approximate location",
+          "code": "C",
+          "sentences": "71",
+          "basis": "IP and area codes estimate city or country."
+        }
+      }
+    ],
+    "Personal info": [
+      {
+        "data": "Email address",
+        "optional": true,
+        "purpose": "App functionality, Fraud prevention, security, and compliance",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Email address",
+          "code": "C",
+          "sentences": "59",
+          "basis": "A support request can supply a contact email."
+        }
+      },
+      {
+        "data": "User IDs",
+        "optional": false,
+        "purpose": "App functionality, Analytics, Advertising or marketing, Fraud prevention, security, and compliance, Account management",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "User IDs",
+          "code": "U",
+          "sentences": "29,67",
+          "basis": "Account and device identifiers overlap. A separate user ID is unclear."
+        }
+      },
+      {
+        "data": "Phone number",
+        "optional": false,
+        "purpose": "App functionality, Analytics, Fraud prevention, security, and compliance",
+        "type": "Personal info",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Phone number",
+          "code": "C",
+          "sentences": "29",
+          "basis": "A phone number is required at registration."
+        }
+      }
+    ],
+    "Financial info": [
+      {
+        "data": "User payment info",
+        "optional": true,
+        "purpose": "App functionality, Fraud prevention, security, and compliance",
+        "type": "Financial info",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "User payment info",
+          "code": "C",
+          "sentences": "55-57",
+          "basis": "Payment methods are processed for payment features."
+        }
+      },
+      {
+        "data": "Purchase history",
+        "optional": true,
+        "purpose": "App functionality, Analytics, Fraud prevention, security, and compliance",
+        "type": "Financial info",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Purchase history",
+          "code": "C",
+          "sentences": "55-56",
+          "basis": "Transaction amounts and purchase details are processed."
+        }
+      }
+    ],
+    "Health and fitness": [],
+    "Messages": [],
+    "Photos and videos": [],
+    "Audio": [],
+    "Files and docs": [],
+    "Calendar": [],
+    "Contacts": [
+      {
+        "data": "Contacts",
+        "optional": true,
+        "purpose": "App functionality, Fraud prevention, security, and compliance",
+        "type": "Contacts",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Contacts",
+          "code": "C",
+          "sentences": "45",
+          "basis": "Optional upload sends address-book entries."
+        }
+      }
+    ],
+    "App activity": [
+      {
+        "data": "App interactions",
+        "optional": false,
+        "purpose": "App functionality, Analytics, Advertising or marketing, Fraud prevention, security, and compliance",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "App interactions",
+          "code": "C",
+          "sentences": "62-64",
+          "basis": "Activity logs include frequency and duration of interactions."
+        }
+      },
+      {
+        "data": "In-app search history",
+        "optional": false,
+        "purpose": "App functionality, Analytics",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "In-app search history",
+          "code": "L",
+          "sentences": "62-64",
+          "basis": "Usage logs are described but no specific search history was located."
+        }
+      },
+      {
+        "data": "Other user-generated content",
+        "optional": true,
+        "purpose": "App functionality, Analytics, Fraud prevention, security, and compliance, Personalization",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Other user-generated content",
+          "code": "C",
+          "sentences": "48-52",
+          "basis": "Group descriptions and status updates are user contributions."
+        }
+      }
+    ],
+    "Web browsing": [],
+    "App info and performance": [
+      {
+        "data": "Crash logs",
+        "optional": false,
+        "purpose": "App functionality, Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Crash logs",
+          "code": "C",
+          "sentences": "63",
+          "basis": "The service logs crashes."
+        }
+      },
+      {
+        "data": "Diagnostics",
+        "optional": false,
+        "purpose": "App functionality, Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Diagnostics",
+          "code": "C",
+          "sentences": "62-63",
+          "basis": "The policy describes diagnostic information."
+        }
+      },
+      {
+        "data": "Other app performance data",
+        "optional": false,
+        "purpose": "App functionality, Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Other app performance data",
+          "code": "C",
+          "sentences": "62-63",
+          "basis": "Performance reports are named separately from crashes."
+        }
+      }
+    ],
+    "Device or other IDs": [
+      {
+        "data": "Device or other IDs",
+        "optional": false,
+        "purpose": "App functionality, Analytics, Developer communications, Advertising or marketing, Fraud prevention, security, and compliance",
+        "type": "Device or other IDs",
+        "action": "collect",
+        "review": {
+          "appId": "com.whatsapp",
+          "action": "collect",
+          "subtype": "Device or other IDs",
+          "code": "C",
+          "sentences": "66-67",
+          "basis": "Identifiers link devices and accounts."
+        }
+      }
+    ]
+  }
+}

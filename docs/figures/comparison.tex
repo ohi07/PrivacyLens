@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,every node/.style={font=\small,text=ink}]
+\foreach \x/\c/\t in {0/ocean/Supported,50/amber/Not located,101/grayblue/Unclear}{
+\fill[\c](\x,0)rectangle ++(4,4);
+\node[anchor=west] at(\x+5,2){\t};}
+\foreach \y/\app/\a/\b/\c in {11/WhatsApp/12/1/1,21/imo/6/0/0,31/CapCut/11/1/4,41/ShareKaro/1/6/1,51/Telegram/9/0/1}{
+\node[anchor=west] at(0,\y){\bfseries \app};
+\foreach \i in {1,...,16}{
+\ifnum\i>\numexpr\a+\b+\c\relax\else
+\def\paint{ocean}
+\ifnum\i>\a\def\paint{amber}\fi
+\ifnum\i>\numexpr\a+\b\relax\def\paint{grayblue}\fi
+\fill[\paint] (23+7*\i,\y-3) rectangle ++(6,6);
+\fi}
+\pgfmathtruncatemacro{\total}{\a+\b+\c}
+\node[anchor=east] at(158,\y){\bfseries \a/\total};}
+\end{tikzpicture}

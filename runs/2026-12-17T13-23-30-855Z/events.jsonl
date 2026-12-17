@@ -1,0 +1,33 @@
+{"utc":"2026-12-17T13:23:30.855Z","event":"start","dir":"runs/2026-12-17T13-23-30-855Z","chart":"TOP_FREE","country":"bd","language":"en","node":"v24.24.0"}
+{"utc":"2026-12-17T13:23:33.729Z","event":"chart","count":10}
+{"utc":"2026-12-17T13:23:33.892Z","event":"label","appId":"com.bKash.customerapp","rank":1,"collected":0,"shared":1,"policy":true}
+{"utc":"2026-12-17T13:23:34.028Z","event":"label","appId":"com.openai.chatgpt","rank":2,"collected":11,"shared":1,"policy":true}
+{"utc":"2026-12-17T13:23:34.196Z","event":"label","appId":"com.whatsapp","rank":3,"collected":14,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:23:34.334Z","event":"label","appId":"com.konasl.nagad","rank":4,"collected":11,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:23:34.471Z","event":"label","appId":"com.zhiliaoapp.musically.go","rank":5,"collected":25,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:23:34.597Z","event":"label","appId":"com.imo.android.imoim","rank":6,"collected":6,"shared":0,"policy":true}
+{"utc":"2026-12-17T13:23:34.728Z","event":"label","appId":"com.lemon.lvoverseas","rank":7,"collected":15,"shared":1,"policy":true}
+{"utc":"2026-12-17T13:23:34.895Z","event":"label","appId":"com.zhiliaoapp.musically","rank":8,"collected":25,"shared":6,"policy":true}
+{"utc":"2026-12-17T13:23:35.041Z","event":"label","appId":"com.facebook.katana","rank":9,"collected":37,"shared":5,"policy":true}
+{"utc":"2026-12-17T13:23:35.188Z","event":"label","appId":"com.facebook.orca","rank":10,"collected":37,"shared":5,"policy":true}
+{"utc":"2026-12-17T13:23:35.188Z","event":"end"}
+{"appId": "com.bKash.customerapp", "event": "policy", "url": "https://www.bkash.com/en/page/privacy-notice", "error": "No HTML", "utc": "2026-12-17T13:24:02.837332+00:00"}
+{"appId": "com.openai.chatgpt", "event": "policy", "url": "https://openai.com/policies/privacy-policy", "error": "No HTML", "utc": "2026-12-17T13:24:02.837977+00:00"}
+{"appId": "com.whatsapp", "event": "policy", "url": "https://www.whatsapp.com/legal/privacy-policy", "error": "No HTML", "utc": "2026-12-17T13:24:02.838358+00:00"}
+{"appId": "com.konasl.nagad", "event": "policy", "url": "https://nagad.com.bd/pg/?n=privacy-policy", "error": "No HTML", "utc": "2026-12-17T13:24:02.838747+00:00"}
+{"appId": "com.zhiliaoapp.musically.go", "event": "policy", "url": "https://www.tiktok.com/legal/privacy-policy", "error": "No HTML", "utc": "2026-12-17T13:24:02.839336+00:00"}
+{"appId": "com.imo.android.imoim", "event": "policy", "url": "https://imo.im/privacy", "error": "No HTML", "utc": "2026-12-17T13:24:02.839672+00:00"}
+{"appId": "com.lemon.lvoverseas", "event": "policy", "url": "https://www.capcut.com/clause/privacy-policy", "error": "No HTML", "utc": "2026-12-17T13:24:02.840257+00:00"}
+{"appId": "com.zhiliaoapp.musically", "event": "policy", "url": "https://www.tiktok.com/legal/privacy-policy", "error": "No HTML", "utc": "2026-12-17T13:24:02.840636+00:00"}
+{"appId": "com.facebook.katana", "event": "policy", "url": "https://www.facebook.com/about/privacy/", "error": "No HTML", "utc": "2026-12-17T13:24:02.841017+00:00"}
+{"appId": "com.facebook.orca", "event": "policy", "url": "https://m.facebook.com/policy.php", "error": "No HTML", "utc": "2026-12-17T13:24:02.841355+00:00"}
+{"appId": "com.bKash.customerapp", "event": "policy", "url": "https://www.bkash.com/en/page/privacy-notice", "error": "HTTP Error 403: Forbidden", "utc": "2026-12-17T13:24:15.296406+00:00"}
+{"appId": "com.openai.chatgpt", "event": "policy", "url": "https://openai.com/policies/privacy-policy", "error": "HTTP Error 403: Forbidden", "utc": "2026-12-17T13:24:18.183260+00:00"}
+{"appId": "com.whatsapp", "event": "policy", "url": "https://www.whatsapp.com/legal/privacy-policy", "resolved": "https://www.whatsapp.com/legal/privacy-policy", "chars": 25580, "sha256": "5e382b0f8b3c34cfc02c84e04ef447d3900f41bcace46bd97adbc47f00fd73c8", "utc": "2026-12-17T13:24:20.729334+00:00"}
+{"appId": "com.konasl.nagad", "event": "policy", "url": "https://nagad.com.bd/pg/?n=privacy-policy", "error": "HTTP Error 403: Forbidden", "utc": "2026-12-17T13:24:25.494175+00:00"}
+{"appId": "com.zhiliaoapp.musically.go", "event": "policy", "url": "https://www.tiktok.com/legal/privacy-policy", "resolved": "https://www.tiktok.com/legal/page/row/privacy-policy/en", "chars": 30104, "sha256": "aa88a10ce76eeb2869be6da1fae6c2d99108cd33a7d0c159ae1960fdb26eac49", "utc": "2026-12-17T13:24:33.368574+00:00"}
+{"appId": "com.imo.android.imoim", "event": "policy", "url": "https://imo.im/privacy", "resolved": "https://imo.im/privacy", "chars": 41375, "sha256": "83f21809ed01dafaca6800127bcdae3aa07941d41e53afe4f68d0b3d1ee368be", "utc": "2026-12-17T13:24:36.867728+00:00"}
+{"appId": "com.lemon.lvoverseas", "event": "policy", "url": "https://www.capcut.com/clause/privacy-policy", "resolved": "https://www.capcut.com/clause/privacy-policy", "chars": 57848, "sha256": "3d972b5a900012b0e83e443b67445dbdf19e5198493e7cf483f7de3704edd0cb", "utc": "2026-12-17T13:24:40.668041+00:00"}
+{"appId": "com.zhiliaoapp.musically", "event": "policy", "url": "https://www.tiktok.com/legal/privacy-policy", "resolved": "https://www.tiktok.com/legal/page/row/privacy-policy/en", "chars": 30104, "sha256": "aa88a10ce76eeb2869be6da1fae6c2d99108cd33a7d0c159ae1960fdb26eac49", "utc": "2026-12-17T13:24:46.558694+00:00"}
+{"appId": "com.facebook.katana", "event": "policy", "url": "https://www.facebook.com/about/privacy/", "resolved": "https://www.facebook.com/privacy/policy/", "error": "Missing or short extraction", "utc": "2026-12-17T13:24:50.883795+00:00"}
+{"appId": "com.facebook.orca", "event": "policy", "url": "https://m.facebook.com/policy.php", "resolved": "https://m.facebook.com/privacy/policy/", "chars": 63796, "sha256": "a71142bc393344173a38a208224006989f898be0b3fbd0d3ca3a666b52a4ac04", "utc": "2026-12-17T13:24:56.429924+00:00"}

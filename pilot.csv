@@ -1,0 +1,13 @@
+rank,app,subtype,label_collected,policy_sentences,code,interpretation
+3,WhatsApp,Phone number,yes,29,C,Account creation requires a mobile number
+3,WhatsApp,Email address,yes,59,C,Support can receive a contact address
+3,WhatsApp,Device or other IDs,yes,66-67,C,Device and account identifiers appear in connection information
+3,WhatsApp,Precise location,no,69,U,Optional location features require scope review
+6,imo,Phone number,yes,31,C,Registration uses the mobile number
+6,imo,Email address,yes,101,C,Android account details can include email
+6,imo,Device or other IDs,yes,100,C,Advertising identifier appears in device information
+6,imo,Precise location,no,74-76,U,Permission based GPS use needs processing review
+7,CapCut,Phone number,yes,8-9,C,Account information can include phone number
+7,CapCut,Email address,yes,43,C,Third-party login can supply an email address
+7,CapCut,Device or other IDs,yes,22-23,C,Technical data includes device and advertising identifiers
+7,CapCut,Precise location,no,,X,Only approximate location identified in scope

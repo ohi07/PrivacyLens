@@ -1,0 +1,224 @@
+{
+  "rank": 12,
+  "title": "ShareKaro: File Share&Transfer",
+  "appId": "com.sharekaro.app",
+  "metadata": {
+    "title": "ShareKaro: File Share&Transfer",
+    "genre": "Tools",
+    "installs": "100,000,000+",
+    "developer": "ShareKaro Team",
+    "containsAds": true,
+    "adSupported": true,
+    "privacyPolicy": "https://web.sharekaro.app/t/privacy.html",
+    "version": "5.1.79"
+  },
+  "permissions": {
+    "Device & app history": [
+      "retrieve running apps"
+    ],
+    "Contacts": [
+      "modify your contacts",
+      "read your contacts"
+    ],
+    "Location": [
+      "approximate location (network-based)",
+      "precise location (GPS and network-based)"
+    ],
+    "Photos/Media/Files": [
+      "access USB storage filesystem",
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Storage": [
+      "modify or delete the contents of your USB storage",
+      "read the contents of your USB storage"
+    ],
+    "Camera": [
+      "take pictures and videos"
+    ],
+    "Wi-Fi connection information": [
+      "view Wi-Fi connections"
+    ],
+    "Other": [
+      "Google Play license check",
+      "access Bluetooth settings",
+      "allow Wi-Fi Multicast reception",
+      "change network connectivity",
+      "change your audio settings",
+      "connect and disconnect from Wi-Fi",
+      "control vibration",
+      "delete all app cache data",
+      "draw over other apps",
+      "expand/collapse status bar",
+      "full network access",
+      "install shortcuts",
+      "measure app storage space",
+      "modify system settings",
+      "pair with Bluetooth devices",
+      "prevent device from sleeping",
+      "read Google service configuration",
+      "run at startup",
+      "uninstall shortcuts",
+      "view network connections"
+    ],
+    "Uncategorized": [
+      "delete apps",
+      "modify/delete internal media storage contents",
+      "read Home settings and shortcuts",
+      "receive data from Internet",
+      "update component usage statistics"
+    ]
+  },
+  "policy": "https://web.sharekaro.app/t/privacy.html",
+  "sha256": "e8d6d71f24853a8bafa1feb17ea66fdffeda20111a9f56202fdc18c77ed4aa72",
+  "security": [
+    {
+      "practice": "Data isn\u2019t encrypted",
+      "description": "Your data isn\u2019t transferred over a secure connection"
+    },
+    {
+      "practice": "Data can\u2019t be deleted",
+      "description": "The developer doesn\u2019t provide a way for you to request that your data be deleted"
+    }
+  ],
+  "categories": {
+    "Location": [
+      {
+        "data": "Approximate location",
+        "optional": false,
+        "purpose": "App functionality",
+        "type": "Location",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "Approximate location",
+          "code": "L",
+          "sentences": "12",
+          "basis": "Network type does not establish a location estimate."
+        }
+      },
+      {
+        "data": "Precise location",
+        "optional": false,
+        "purpose": "App functionality",
+        "type": "Location",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "Precise location",
+          "code": "L",
+          "sentences": "12",
+          "basis": "Device details do not specify fine location."
+        }
+      }
+    ],
+    "Personal info": [],
+    "Financial info": [],
+    "Health and fitness": [],
+    "Messages": [],
+    "Photos and videos": [],
+    "Audio": [],
+    "Files and docs": [],
+    "Calendar": [],
+    "Contacts": [],
+    "App activity": [
+      {
+        "data": "App interactions",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "App interactions",
+          "code": "U",
+          "sentences": "6-10",
+          "basis": "File metadata may describe a transfer but the scope of interaction logs is unclear."
+        }
+      },
+      {
+        "data": "Installed apps",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "App activity",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "Installed apps",
+          "code": "L",
+          "sentences": "6-12",
+          "basis": "No inventory of installed software was located."
+        }
+      }
+    ],
+    "Web browsing": [],
+    "App info and performance": [
+      {
+        "data": "Crash logs",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "Crash logs",
+          "code": "L",
+          "sentences": "6-12",
+          "basis": "The usage section does not identify crash logs."
+        }
+      },
+      {
+        "data": "Diagnostics",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "Diagnostics",
+          "code": "L",
+          "sentences": "6-14",
+          "basis": "Troubleshooting is a purpose. No diagnostic data type was located."
+        }
+      },
+      {
+        "data": "Other app performance data",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "App info and performance",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "Other app performance data",
+          "code": "L",
+          "sentences": "6-12",
+          "basis": "No specific performance measurements were located."
+        }
+      }
+    ],
+    "Device or other IDs": [
+      {
+        "data": "Device or other IDs",
+        "optional": false,
+        "purpose": "Analytics",
+        "type": "Device or other IDs",
+        "action": "collect",
+        "review": {
+          "appId": "com.sharekaro.app",
+          "action": "collect",
+          "subtype": "Device or other IDs",
+          "code": "C",
+          "sentences": "12",
+          "basis": "The device paragraph lists device identifiers."
+        }
+      }
+    ]
+  }
+}

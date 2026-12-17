@@ -1,0 +1,57 @@
+{
+  "Device & app history": [
+    "retrieve running apps"
+  ],
+  "Contacts": [
+    "modify your contacts",
+    "read your contacts"
+  ],
+  "Location": [
+    "approximate location (network-based)",
+    "precise location (GPS and network-based)"
+  ],
+  "Photos/Media/Files": [
+    "access USB storage filesystem",
+    "modify or delete the contents of your USB storage",
+    "read the contents of your USB storage"
+  ],
+  "Storage": [
+    "modify or delete the contents of your USB storage",
+    "read the contents of your USB storage"
+  ],
+  "Camera": [
+    "take pictures and videos"
+  ],
+  "Wi-Fi connection information": [
+    "view Wi-Fi connections"
+  ],
+  "Other": [
+    "Google Play license check",
+    "access Bluetooth settings",
+    "allow Wi-Fi Multicast reception",
+    "change network connectivity",
+    "change your audio settings",
+    "connect and disconnect from Wi-Fi",
+    "control vibration",
+    "delete all app cache data",
+    "draw over other apps",
+    "expand/collapse status bar",
+    "full network access",
+    "install shortcuts",
+    "measure app storage space",
+    "modify system settings",
+    "pair with Bluetooth devices",
+    "prevent device from sleeping",
+    "read Google service configuration",
+    "run at startup",
+    "uninstall shortcuts",
+    "view network connections"
+  ],
+  "Uncategorized": [
+    "delete apps",
+    "modify/delete internal media storage contents",
+    "read Home settings and shortcuts",
+    "receive data from Internet",
+    "update component usage statistics"
+  ]
+}

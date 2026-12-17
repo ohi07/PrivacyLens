@@ -1,0 +1,18 @@
+CapCut: Video & Photo Editor https://www.capcut.com/clause/privacy-policy
+Permission groups Calendar, Photos/Media/Files, Storage, Camera, Microphone, Wi-Fi connection information, Other, Uncategorized
+collect Location / Approximate location C S27 SIM region and IP supply approximate location.
+collect Personal info / Email address C S43 Third-party sign-in can supply an email.
+collect Personal info / User IDs U S8-9,25 Login credentials alone do not establish a unique user ID.
+collect Personal info / Phone number C S8-9 A phone number can be part of an account profile.
+collect Photos and videos / Photos C S11-13 Users upload photographs.
+collect Photos and videos / Videos C S11-13 Users upload video content.
+collect Audio / Voice or sound recordings C S11-13 Uploaded media includes audio recordings.
+collect Audio / Music files U S11-13 General audio does not establish a separate music category.
+collect Audio / Other audio files U S11-13 Other audio cannot be distinguished from recordings.
+collect App activity / App interactions C S29-30 Usage includes views and interactions.
+collect App activity / Other user-generated content C S11-13 Prompts and templates are user submissions.
+collect App activity / Other actions U S29-30 Filter activity may overlap with interactions. Scope is unclear.
+share App activity / Installed apps L S23,57-59 File names and partner integrations do not expressly establish sharing a list of installed apps.
+collect App info and performance / Crash logs C S24 Crash reports appear in technical information.
+collect App info and performance / Diagnostics C S24 The technical section covers diagnostics.
+collect Device or other IDs / Device or other IDs C S22-23 Device and advertising identifiers are technical information.
